@@ -1,1 +1,15 @@
-# FPGA_Pong
+# 🕹️ Pong - Trabajo SED 🕹️
+
+Proyecto basado en el videojuego Pong para dos jugadores utilizando un FPGA Nexys A7-100T
+
+## Caracteristicas 🏓
+- Dos jugadores
+- Control por teclado USB
+- Visualizacion por pantalla led conexion VGA
+- Deteccion de colisiones
+- Sistema de puntuacion
+
+## Herramientas 🔧
+- FPGA: Nexys A7-100T
+- Lenguaje: VHDL
+- Software programacion: Vivado
