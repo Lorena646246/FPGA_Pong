@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../TrabajoFPGA.srcs/sources_1/new/PongReloj.vhd" \
+"../../../../TrabajoFPGA.srcs/sim_1/new/PongReloj_tb.vhd" \
+
+# Do not sort compile order
+nosort
