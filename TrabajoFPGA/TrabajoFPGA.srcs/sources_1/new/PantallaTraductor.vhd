@@ -39,7 +39,7 @@ entity PantallaTraductor is
         x: out unsigned(9 downto 0); --Bits x 640+16+96+48
         y: out unsigned(9 downto 0); --Bits y 480+10+2+33
         margen: out std_logic; --Señal si esta en el margen de 640x480
-        margentick: out std_logic; --Pulso de final de margen
+        frame: out std_logic; --Pulso de final de frame
         sincrohorizontal: out std_logic; 
         sincrovertical: out std_logic
     );
@@ -56,7 +56,7 @@ begin
     begin
         if rising_edge(clk25) then
 
-          margentick <= '0';
+          frame <= '0';
           
            if reset = '1' then
               cnt_h <= (others => '0');
@@ -72,7 +72,7 @@ begin
                     end if;
             
                 if cnt_v = 479 then
-                margentick <= '1';
+                frame <= '1';
                 end if;
             
                 else
