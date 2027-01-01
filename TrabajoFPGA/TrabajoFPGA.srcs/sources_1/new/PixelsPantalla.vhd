@@ -72,6 +72,7 @@ begin
         when 7 => seg := "1110000";
         when 8 => seg := "1111111";
         when 9 => seg := "1111011";
+        when others => seg := "0000000";
     end case;
 
     medio := (alto - grosor) / 2;   --Linea del medio

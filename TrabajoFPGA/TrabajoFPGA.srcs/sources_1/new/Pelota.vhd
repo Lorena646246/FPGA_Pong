@@ -68,7 +68,7 @@ begin
                 direccion_x <= '1';
                 direccion_y <= '1';
 
-          elsif frame = '1' then --Coordinar con los frames de dibujado
+          elsif frame = '1' and jugar = '1' then --Coordinar con los frames de dibujado
                 if direccion_x = '1' then --Direcciones que lleva y velocidad
                     pos_x <= pos_x + velocidad;
                 else

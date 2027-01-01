@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a100tcsg324-1" LaunchTime="1798832438">
+  <File Type="PA-TCL" Name="PongTop.tcl"/>
+  <File Type="REPORTS-TCL" Name="PongTop_reports.tcl"/>
+  <File Type="INIT-TIMING" Name="PongTop_timing_summary_init.rpt"/>
+  <File Type="OPT-DCP" Name="PongTop_opt.dcp"/>
+  <File Type="OPT-DRC" Name="PongTop_drc_opted.rpt"/>
+  <File Type="OPT-UTIL" Name="PongTop_utilization_opted.rpt"/>
+  <File Type="OPT-UTIL-PB" Name="PongTop_utilization_opted.pb"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="PongTop_methodology_drc_opted.rpt"/>
+  <File Type="OPT-HWDEF" Name="PongTop.hwdef"/>
+  <File Type="OPT-TIMING" Name="PongTop_timing_summary_opted.rpt"/>
+  <File Type="OPT-RQA-PB" Name="PongTop_rqa_opted.pb"/>
+  <File Type="PWROPT-DCP" Name="PongTop_pwropt.dcp"/>
+  <File Type="PWROPT-DRC" Name="PongTop_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="PongTop_timing_summary_pwropted.rpt"/>
+  <File Type="PLACE-DCP" Name="PongTop_placed.dcp"/>
+  <File Type="PLACE-IO" Name="PongTop_io_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="PongTop_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL" Name="PongTop_utilization_placed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="PongTop_utilization_placed.pb"/>
+  <File Type="PLACE-CTRL" Name="PongTop_control_sets_placed.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="PongTop_incremental_reuse_placed.rpt"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="PongTop_incremental_reuse_pre_placed.rpt"/>
+  <File Type="PLACE-TIMING" Name="PongTop_timing_summary_placed.rpt"/>
+  <File Type="PLACE-RQA-PB" Name="PongTop_rqa_placed.pb"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="PongTop_postplace_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="PongTop_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="PHYSOPT-DCP" Name="PongTop_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="PongTop_drc_physopted.rpt"/>
+  <File Type="PHYSOPT-TIMING" Name="PongTop_timing_summary_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="PongTop_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="PongTop_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="PongTop_routed_bb.dcp"/>
+  <File Type="ROUTE-UTIL" Name="PongTop_utilization_routed.rpt"/>
+  <File Type="ROUTE-UTIL-PB" Name="PongTop_utilization_routed.pb"/>
+  <File Type="ROUTE-DRC" Name="PongTop_drc_routed.rpt"/>
+  <File Type="ROUTE-DRC-PB" Name="PongTop_drc_routed.pb"/>
+  <File Type="ROUTE-DRC-RPX" Name="PongTop_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="PongTop_methodology_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="PongTop_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="PongTop_methodology_drc_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="PongTop_power_routed.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="PongTop_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="PongTop_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="PongTop_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="PongTop_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="PongTop_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="PongTop_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="PongTop_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="PongTop_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="PongTop_clock_utilization_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW" Name="PongTop_bus_skew_routed.rpt"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="PongTop_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="PongTop_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-RQS-PB" Name="PongTop_rqs_routed.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="PongTop_postroute_physopt.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="PongTop_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="PongTop_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="PongTop_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="PongTop_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="PongTop_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="PongTop_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="PongTop_bus_skew_postroute_physopted.rpx"/>
+  <File Type="BG-BIT" Name="PongTop.bit"/>
+  <File Type="BG-BIN" Name="PongTop.bin"/>
+  <File Type="BITSTR-MSK" Name="PongTop.msk"/>
+  <File Type="BITSTR-RBT" Name="PongTop.rbt"/>
+  <File Type="BITSTR-NKY" Name="PongTop.nky"/>
+  <File Type="BITSTR-BMM" Name="PongTop_bd.bmm"/>
+  <File Type="BITSTR-MMI" Name="PongTop.mmi"/>
+  <File Type="PDI-FILE" Name="PongTop.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="PongTop_boot.pdi"/>
+  <File Type="PL-PDI-FILE" Name="PongTop_pld.pdi"/>
+  <File Type="RCFI_FILE" Name="PongTop.rcfi"/>
+  <File Type="CFI_FILE" Name="PongTop.cfi"/>
+  <File Type="RNPI_FILE" Name="PongTop.rnpi"/>
+  <File Type="RCDO-FILE" Name="PongTop.rcdo"/>
+  <File Type="MARKER-RNPI-FILE" Name="PongTop_markers.rnpi"/>
+  <File Type="MARKER-RCDO-FILE" Name="PongTop_markers.rcdo"/>
+  <File Type="BOOT_RNPI_FILE" Name="PongTop_boot.rnpi"/>
+  <File Type="BOOT_MARKER_RNPI_FILE" Name="PongTop_boot_markers.rnpi"/>
+  <File Type="PL_RNPI_FILE" Name="PongTop_pld.rnpi"/>
+  <File Type="PL_MARKER_RNPI_FILE" Name="PongTop_pld_markers.rnpi"/>
+  <File Type="PL_MASK_RNPI_FILE" Name="PongTop_pld_mask.rnpi"/>
+  <File Type="PL_SHUTDOWN_RNPI_FILE" Name="PongTop_pld_shutdown.rnpi"/>
+  <File Type="PL_UNMASK_RNPI_FILE" Name="PongTop_pld_unmask.rnpi"/>
+  <File Type="PL-RCDO-FILE" Name="PongTop_pld.rcdo"/>
+  <File Type="PL-CLEAR-RCDO-FILE" Name="PongTop_pld_clear.rcdo"/>
+  <File Type="PL_MARKER_RCDO_FILE" Name="PongTop_pld_markers.rcdo"/>
+  <File Type="PL_MASK_RCDO_FILE" Name="PongTop_pld_mask.rcdo"/>
+  <File Type="PL_UNMASK_MARKER_RCDO_FILE" Name="PongTop_pld_unmask_markers.rcdo"/>
+  <File Type="PL_UNMASK_RCDO_FILE" Name="PongTop_pld_unmask.rcdo"/>
+  <File Type="NPI_FILE" Name="PongTop.npi"/>
+  <File Type="RBD_FILE" Name="PongTop.rbd"/>
+  <File Type="MMI-FILE" Name="PongTop.mmi"/>
+  <File Type="BIF-FILE" Name="PongTop.bif"/>
+  <File Type="BOOT-BIF-FILE" Name="PongTop_boot.bif"/>
+  <File Type="PL-BIF-FILE" Name="PongTop_pld.bif"/>
+  <File Type="LTX-FILE" Name="PongTop.ltx"/>
+  <File Type="BOOT-LTX-FILE" Name="PongTop_boot.ltx"/>
+  <File Type="PL-LTX-FILE" Name="PongTop_pld.ltx"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="PongTop.ltx"/>
+  <File Type="BITSTR-SYSDEF" Name="PongTop.sysdef"/>
+  <File Type="BG-BGN" Name="PongTop.bgn"/>
+  <File Type="BG-DRC" Name="PongTop.drc"/>
+  <File Type="RDI-RDI" Name="PongTop.vdi"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="ROUTE-RQS" Name="PongTop_routed.rqs"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="PongTop_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/PS2Transductor.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/PantallaTraductor.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/Pelota.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/PixelsPantalla.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/PongJuego.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/PongReloj.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/Puntuacion.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/Raqueta.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/TecladoTraductor.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/PongTop.vhd">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="PongTop"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/Downloads/Nexys-A7-100T-Master.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/../../../Downloads/Nexys-A7-100T-Master.xdc"/>
+        <Attr Name="ImportTime" Val="1791317784"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2025"/>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>
