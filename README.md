@@ -5,11 +5,12 @@ Proyecto basado en el videojuego Pong para dos jugadores utilizando un FPGA Nexy
 ## Caracteristicas 🏓
 - Dos jugadores
 - Control por teclado USB
-- Visualizacion por pantalla led conexion VGA
+- Visualizacion por pantalla conexion VGA
 - Deteccion de colisiones
 - Sistema de puntuacion
+- Modos de juego
 
 ## Herramientas 🔧
 - FPGA: Nexys A7-100T
 - Lenguaje: VHDL
-- Software programacion: Vivado
+- Software programacion: Vivado 2025.1
