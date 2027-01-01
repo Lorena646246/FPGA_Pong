@@ -41,7 +41,9 @@ entity Pelota is
         pelota_x: out unsigned(9 downto 0); --Son los de la esquina superior izq, como con el resto de raquetas, pantalla, numeros etc
         pelota_y: out unsigned(9 downto 0);
         punto1: out std_logic;
-        punto2: out std_logic
+        punto2: out std_logic;
+        jugar: in std_logic;
+        frenetico: in std_logic
     );
 end Pelota;
 
@@ -51,9 +53,10 @@ architecture Behavioral of Pelota is
     signal pos_y: unsigned(9 downto 0) := "0011101011"; --Posicion 235
     signal direccion_x: std_logic := '1'; --Movimiento inicial, hacia abajo y hacia la derecha
     signal direccion_y: std_logic := '1';
+    signal velocidad: unsigned(2 downto 0); --Para los modos
 
 begin
-
+    velocidad <= "110" when frenetico = '1'else "011"; --Ajustar la velocidad al modo
     process(clk25)
     begin
         if rising_edge(clk25) then
@@ -67,15 +70,15 @@ begin
 
           elsif frame = '1' then --Coordinar con los frames de dibujado
                 if direccion_x = '1' then --Direcciones que lleva y velocidad
-                    pos_x <= pos_x + 3;
+                    pos_x <= pos_x + velocidad;
                 else
-                    pos_x <= pos_x - 3;
+                    pos_x <= pos_x - velocidad;
                 end if;
 --Movimientos horizontal y vertical respectivamente, 3 bits por frame
                 if direccion_y = '1' then
-                    pos_y <= pos_y + 3;
+                    pos_y <= pos_y + velocidad;
                 else
-                    pos_y <= pos_y - 3;
+                    pos_y <= pos_y - velocidad;
                 end if;
 
 --Rebotes, 0 para el inferior y 470 superior porque son los 10 de largo que mide la pelota

@@ -36,11 +36,10 @@ entity Raqueta is
         clk25: in std_logic;
         reset: in std_logic;
         frame: in std_logic;
-
         subir: in std_logic;
         bajar: in std_logic;
-
-        posicion_y: out unsigned(9 downto 0)
+        posicion_y: out unsigned(9 downto 0);
+        jugar: in std_logic
     );
 end Raqueta;
 
@@ -57,7 +56,7 @@ begin
             if reset = '1' then
                 posicion <= "0011001101"; --205
 
-            elsif frame = '1' then
+            elsif frame = '1' and jugar = '1' then
                 if subir = '1' and bajar = '0' then
                     if posicion >= 4 then --4 es la velocidad de subida o baja, bits por frame
                         posicion <= posicion - 4;
